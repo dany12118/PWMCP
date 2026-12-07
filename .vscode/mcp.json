@@ -1,0 +1,16 @@
+{
+	"inputs": [],
+	"servers": {
+		"pmcp": {
+			"type": "stdio",
+			"command": "node",
+			"args": [
+				"${workspaceFolder}\\MCP\\dist\\server.js"
+			],
+			"cwd": "${workspaceFolder}\\PAutomation",
+			"env": {
+				"NODE_ENV": "production"
+			}
+		}
+	}
+}

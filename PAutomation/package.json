@@ -1,0 +1,32 @@
+{
+  "name": "playwright-automation",
+  "version": "1.0.0",
+  "description": "Playwright test framework with Page Object Model - 10 Sample Test Cases",
+  "main": "dist/index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:debug": "playwright test --debug",
+    "test:headed": "playwright test --headed",
+    "test:allure": "node scripts/run-allure.mjs",
+    "test:report": "playwright show-report",
+    "test:single": "playwright test",
+    "build": "tsc",
+    "clean": "rm -rf dist reports test-results"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^20.19.43",
+    "allure": "^3.33.0",
+    "allure-playwright": "^3.15.0",
+    "typescript": "^5.0.0"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "testing",
+    "e2e"
+  ],
+  "dependencies": {
+    "playwright": "^1.65.1"
+  }
+}

@@ -1,0 +1,40 @@
+User Story: US-1001 - User Login
+
+Story ID: US-1001
+
+Title: User Login to Application
+
+As a registered user
+ I want to log in to the application using valid credentials
+ So that I can access my dashboard and application features.
+
+Acceptance Criteria
+AC1 - Successful Login
+
+Given the user is on the login page
+ When the user enters valid username and password
+ Then the user should be successfully logged in and redirected to the dashboard.
+
+AC2 - Invalid Password
+
+Given the user is on the login page
+ When the user enters a valid username and invalid password
+ Then an error message "Invalid username or password" should be displayed.
+
+AC3 - Required Fields Validation
+
+Given the user is on the login page
+ When the user clicks Login without entering username and password
+ Then validation messages should be displayed for both mandatory fields.
+
+AC4 - Remember Me Functionality
+
+Given the user selects the "Remember Me" checkbox during login
+ When the user successfully logs in and reopens the application
+ Then the username should be pre-populated on the login page.
+
+AC5 - Account Lock After Failed Attempts
+
+Given a user account is active
+ When the user enters an incorrect password 5 consecutive times
+ Then the account should be locked for 15 minutes and an appropriate message should be displayed.

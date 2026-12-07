@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "pmcp": {
+      "command": "node",
+      "args": ["C:\\Users\\dmetri\\VSCode\\PMCP\\dist\\server.js"],
+      "env": {
+        "NODE_ENV": "production"
+      }
+    }
+  }
+}

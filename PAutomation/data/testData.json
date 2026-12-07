@@ -1,0 +1,83 @@
+{
+  "validUsers": [
+    {
+      "username": "user1@example.com",
+      "password": "Password@123",
+      "name": "John Doe"
+    },
+    {
+      "username": "user2@example.com",
+      "password": "Password@456",
+      "name": "Jane Smith"
+    }
+  ],
+  "invalidUsers": [
+    {
+      "username": "invalid@example.com",
+      "password": "WrongPassword",
+      "errorMessage": "Invalid credentials"
+    },
+    {
+      "username": "user1@example.com",
+      "password": "",
+      "errorMessage": "Password is required"
+    }
+  ],
+  "products": [
+    {
+      "id": 1,
+      "name": "Laptop",
+      "price": 999.99,
+      "category": "Electronics",
+      "stock": 10
+    },
+    {
+      "id": 2,
+      "name": "Mouse",
+      "price": 29.99,
+      "category": "Electronics",
+      "stock": 50
+    },
+    {
+      "id": 3,
+      "name": "Keyboard",
+      "price": 79.99,
+      "category": "Electronics",
+      "stock": 25
+    },
+    {
+      "id": 4,
+      "name": "Monitor",
+      "price": 299.99,
+      "category": "Electronics",
+      "stock": 15
+    },
+    {
+      "id": 5,
+      "name": "USB Cable",
+      "price": 9.99,
+      "category": "Accessories",
+      "stock": 100
+    }
+  ],
+  "shippingAddresses": [
+    {
+      "firstName": "John",
+      "lastName": "Doe",
+      "email": "john@example.com",
+      "address": "123 Main St",
+      "city": "New York",
+      "state": "NY",
+      "zip": "10001"
+    },
+    {
+      "firstName": "Jane",
+      "lastName": "Smith",
+      "email": "jane@example.com",
+      "address": "456 Oak Ave",
+      "city": "Los Angeles",
+      "state": "CA",
+      "zip": "90001"
+    }
+  ]
+}
